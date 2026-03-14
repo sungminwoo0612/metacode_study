@@ -1,0 +1,25 @@
+.env
+.env.*
+.env_*
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+*.der
+*.csr
+*.jks
+*.keystore
+*.p7b
+*.p7c
+*.p8
+secrets.json
+config/secrets.yml
+secrets/
+private/
+credentials/
+# Uncomment below if you want to ignore OS- or IDE-specific secret/config locations
+# .DS_Store
+# .vscode/settings.json
+
+**/.venv
